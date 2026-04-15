@@ -1,0 +1,10 @@
+Bundle-Name: TourGuide-api
+Bundle-SymbolicName: com.freetours.guide.api
+Bundle-Version: 1.0.0
+Export-Package:\
+	com.freetours.guide.exception,\
+	com.freetours.guide.model,\
+	com.freetours.guide.service,\
+	com.freetours.guide.service.persistence
+-check: EXPORTS
+-includeresource: META-INF/service.xml=../TourGuide-service/service.xml

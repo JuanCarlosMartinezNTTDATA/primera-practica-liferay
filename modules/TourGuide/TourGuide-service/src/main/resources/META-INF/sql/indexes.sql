@@ -1,0 +1,1 @@
+create unique index IX_EAE73FD4 on TG_TourGuide (uuid_[$COLUMN_LENGTH:75$], groupId);
