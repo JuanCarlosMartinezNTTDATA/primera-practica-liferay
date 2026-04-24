@@ -1,0 +1,5 @@
+tours-theme:
+  type: themeCSS
+  name: Tours Theme
+  clayURL: css/clay.css
+  mainURL: css/main.css
